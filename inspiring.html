@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inspiration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f9d423 0%, #ff4e50 100%);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      transition: background 1s;
+    }
+    .inspire-box {
+      background: rgba(255, 255, 255, 0.90);
+      padding: 40px 50px;
+      border-radius: 24px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: float 3s ease-in-out infinite;
+    }
+    .inspire-box h1 {
+      margin: 0 0 16px 0;
+      color: #de4269;
+      font-size: 2.4rem;
+    }
+    .inspire-box p {
+      font-size: 1.25rem;
+      color: #444;
+      margin-top: 0;
+    }
+    @keyframes float {
+      0% { transform: translateY(0);}
+      50% { transform: translateY(-20px);}
+      100% { transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="inspire-box">
+    <h1>Keep Moving Forward</h1>
+    <p>
+      Every mountain top is within reach if you just keep climbing.<br>
+      <em>- Barry Finlay</em>
+    </p>
+  </div>
+</body>
+</html>
